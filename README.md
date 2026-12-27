@@ -5,19 +5,13 @@
 Digital Marketing Specialist | SEO | Paid Ads | AI Automation | Growth Strategy
 </h3>
 
+
 <p align="center">
-  <a href="https://rupambhar.ai.studio">
-    <img src="https://img.shields.io/badge/Portfolio-007C7A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rupambhar">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/rupambhar108/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://x.com/RupamBhar108">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
+  <a href="https://rupambhar.ai.studio"><img src="https://img.shields.io/badge/PORTFOLIO-007C7A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rupambhar"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.facebook.com/rupambhar108/"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>&nbsp;
+  <a href="https://www.instagram.com/rupambhar108/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
+  <a href="https://x.com/RupamBhar108"><img src="https://img.shields.io/badge/X%20%2F%20TWITTER-252A30?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 ---
